@@ -1,0 +1,10 @@
+[
+  {
+    "meter_id":"",
+    "reading_timestamp":"not-a-date",
+    "consumption_kwh":"unknown",
+    "voltage_v":null,
+    "power_factor":null,
+    "rejection_reason":"meter_id: required value missing or invalid"
+  }
+]

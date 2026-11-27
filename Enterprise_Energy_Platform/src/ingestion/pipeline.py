@@ -186,7 +186,13 @@ def run_pipeline(
 
         # Load accepted data and advance the watermark atomically.
         with db_engine.begin() as conn:
-            loaded = upsert_frame(conn, accepted, contract)
+            loaded = upsert_frame(
+                conn,
+                accepted,
+                contract,
+                source_name=source_name,
+                run_id=run_id,
+            )
 
             if (
                 dataset == "meter_readings"
@@ -269,6 +275,14 @@ def main():
                 "path": "data/raw/meter_readings.xml",
                 "record_tag": "meter_reading",
                 "name": "meter_readings.xml",
+            },
+        ),
+        (
+            "meter_readings.yaml",
+            {
+                "type": "rest",
+                "url": "http://127.0.0.1:8000/api/v1/meter-readings",
+                "name": "smart_meter_rest_api",
             },
         ),
     ]
