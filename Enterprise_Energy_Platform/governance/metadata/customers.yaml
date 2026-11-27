@@ -1,0 +1,15 @@
+dataset:
+  name: customers
+  domain: Customer
+  source_system: Customer Information System
+  format: csv
+  refresh_frequency: daily
+  owner:
+    business: Customer Operations
+    technical: Enterprise Data Team
+  classification: Confidential
+  fields:
+    - {name: customer_id, type: string, nullable: false}
+    - {name: account_id, type: string, nullable: false}
+    - {name: service_location, type: string, nullable: true}
+  primary_key: [customer_id, account_id]

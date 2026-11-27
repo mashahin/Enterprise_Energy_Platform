@@ -1,0 +1,13 @@
+name: enterprise-energy
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pandas
+  - requests
+  - pyyaml
+  - sqlalchemy
+  - psycopg
+  - python-dotenv
+  - pytest
+  - pip

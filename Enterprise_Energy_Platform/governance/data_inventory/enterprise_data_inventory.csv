@@ -1,0 +1,5 @@
+dataset_name,domain,source_system,format,refresh_frequency,business_owner,technical_steward,classification,description
+customers,Customer,Customer Information System,CSV/SQL,Daily,Customer Operations,Enterprise Data Team,Confidential,Customer account and service-location reference records
+meter_readings,Metering,Smart Metering Platform,JSON/API,Every 15 minutes,Metering Operations,Enterprise Data Team,Confidential,Interval electricity consumption readings
+assets,Asset Management,Enterprise Asset System,CSV/SQL,Daily,Asset Management,Enterprise Data Team,Internal,Registered generating and distribution assets
+weather_observations,Environment,Weather Data Provider,JSON/API,Hourly,Operations Planning,Enterprise Data Team,Internal,Weather observations used for operational analysis

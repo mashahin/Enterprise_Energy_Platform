@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<observations>
+  <observation><station_id>WPG-01</station_id><observed_at>2026-01-01T12:00:00Z</observed_at><temperature_c>-8.5</temperature_c><precipitation_mm>0.0</precipitation_mm></observation>
+  <observation><station_id>WPG-01</station_id><observed_at>2026-01-01T12:15:00Z</observed_at><temperature_c>-8.2</temperature_c><precipitation_mm>0.1</precipitation_mm></observation>
+</observations>

@@ -1,0 +1,18 @@
+policy_name: project_data_classification
+version: 1.0
+classifications:
+  Public:
+    description: Approved for unrestricted public distribution.
+  Internal:
+    description: Routine business information for authorized workforce use.
+  Confidential:
+    description: Sensitive customer, commercial or operational information; access is restricted by business need.
+  Restricted:
+    description: Highly sensitive information requiring explicit authorization and enhanced controls.
+default_classification: Internal
+handling_rules:
+  - Never commit credentials, tokens or secrets to source control.
+  - Use synthetic data in development and training.
+  - Grant least-privilege access to database roles and datasets.
+  - Record the business owner and technical steward for each governed dataset.
+  - Confirm retention, privacy and regulatory requirements with the organization's data governance authority.

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<MeterReadings>
+
+    <meter_reading>
+        <meter_id>MTR-001</meter_id>
+        <reading_timestamp>2026-11-24T11:15:00Z</reading_timestamp>
+        <consumption_kwh>3.10</consumption_kwh>
+        <voltage_v>119.8</voltage_v>
+        <power_factor>0.97</power_factor>
+    </meter_reading>
+
+    <meter_reading>
+        <meter_id>MTR-002</meter_id>
+        <reading_timestamp>2026-11-24T11:30:00Z</reading_timestamp>
+        <consumption_kwh>2.35</consumption_kwh>
+        <voltage_v>120.6</voltage_v>
+        <power_factor>0.95</power_factor>
+    </meter_reading>
+
+</MeterReadings>

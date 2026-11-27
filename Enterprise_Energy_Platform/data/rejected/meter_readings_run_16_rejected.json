@@ -1,0 +1,18 @@
+[
+  {
+    "meter_id":"MTR-003",
+    "reading_timestamp":"2026-11-24T10:15:00Z",
+    "consumption_kwh":-0.5,
+    "voltage_v":null,
+    "power_factor":null,
+    "rejection_reason":"consumption_kwh: value must be >= 0"
+  },
+  {
+    "meter_id":"",
+    "reading_timestamp":"not-a-date",
+    "consumption_kwh":"unknown",
+    "voltage_v":null,
+    "power_factor":null,
+    "rejection_reason":"meter_id: required value missing or invalid"
+  }
+]

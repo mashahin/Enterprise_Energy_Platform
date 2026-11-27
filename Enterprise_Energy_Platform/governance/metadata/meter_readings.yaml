@@ -1,0 +1,54 @@
+
+dataset:
+  name: meter_readings
+  schema_version: "2.0"
+  domain: Metering
+  source_system: Smart Metering Platform
+  format: json
+  refresh_frequency: 15_minutes
+  description: Interval electricity consumption readings from smart meters.
+  owner:
+    business: Metering Operations
+    technical: Enterprise Data Team
+  classification: Confidential
+
+  fields:
+    - name: meter_id
+      type: string
+      nullable: false
+      business_term: Meter ID
+
+    - name: reading_timestamp
+      type: timestamp
+      nullable: false
+      business_term: Reading timestamp
+
+    - name: consumption_kwh
+      type: decimal
+      nullable: false
+      unit: kWh
+      business_term: Consumption kWh
+
+    - name: voltage_v
+      type: decimal
+      nullable: true
+      unit: V
+      business_term: Meter voltage
+
+    - name: power_factor
+      type: decimal
+      nullable: true
+      unit: dimensionless
+      business_term: Electrical power factor
+
+  primary_key: [meter_id, reading_timestamp]
+
+  quality_rules:
+    - rule_id: MR001
+      rule: meter_id must be present and non-empty
+
+    - rule_id: MR002
+      rule: reading_timestamp must parse as a timestamp
+
+    - rule_id: MR003
+      rule: consumption_kwh must be numeric and >= 0

@@ -1,0 +1,8 @@
+[
+  {
+    "customer_id":null,
+    "account_id":" A9004",
+    "service_location":"Invalid example",
+    "rejection_reason":"customer_id: required value missing or invalid"
+  }
+]

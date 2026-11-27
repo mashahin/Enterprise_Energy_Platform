@@ -1,0 +1,8 @@
+term,definition,domain,authoritative_dataset,notes
+Customer ID,Stable identifier for a customer entity,Customer,customers,Do not assume account number and customer ID are interchangeable
+Account ID,Identifier for a billing or service account,Customer,customers,One customer may have multiple accounts
+Meter ID,Stable identifier assigned to a physical meter,Metering,meter_readings,Must resolve to an approved meter registry in a production implementation
+Reading timestamp,Timestamp at which the interval reading applies,Metering,meter_readings,Store with timezone or normalize to UTC
+Consumption kWh,Electrical energy consumed during the measurement interval,Metering,meter_readings,Non-negative decimal quantity measured in kWh
+Asset ID,Stable identifier for a managed physical asset,Asset Management,assets,Must be unique in the asset registry
+Service location,Location associated with a customer account,Customer,customers,Apply privacy and access controls

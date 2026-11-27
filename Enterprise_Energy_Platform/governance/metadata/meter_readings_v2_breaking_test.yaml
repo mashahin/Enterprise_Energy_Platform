@@ -1,0 +1,23 @@
+
+dataset:
+  name: meter_readings
+  schema_version: "2.1-test"
+
+  fields:
+    - name: reading_timestamp
+      type: timestamp
+      nullable: false
+
+    - name: consumption_kwh
+      type: string
+      nullable: false
+
+    - name: voltage_v
+      type: decimal
+      nullable: true
+
+    - name: power_factor
+      type: decimal
+      nullable: true
+
+  primary_key: [reading_timestamp]

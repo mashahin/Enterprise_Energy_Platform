@@ -1,0 +1,16 @@
+dataset:
+  name: weather_observations
+  domain: Environment
+  source_system: Weather Data Provider
+  format: json
+  refresh_frequency: hourly
+  owner:
+    business: Operations Planning
+    technical: Enterprise Data Team
+  classification: Internal
+  fields:
+    - {name: station_id, type: string, nullable: false}
+    - {name: observed_at, type: timestamp, nullable: false}
+    - {name: temperature_c, type: decimal, nullable: true}
+    - {name: precipitation_mm, type: decimal, nullable: true}
+  primary_key: [station_id, observed_at]

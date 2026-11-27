@@ -1,0 +1,15 @@
+dataset:
+  name: assets
+  domain: Asset Management
+  source_system: Enterprise Asset System
+  format: csv
+  refresh_frequency: daily
+  owner:
+    business: Asset Management
+    technical: Enterprise Data Team
+  classification: Internal
+  fields:
+    - {name: asset_id, type: string, nullable: false}
+    - {name: asset_type, type: string, nullable: false}
+    - {name: facility, type: string, nullable: false}
+  primary_key: [asset_id]

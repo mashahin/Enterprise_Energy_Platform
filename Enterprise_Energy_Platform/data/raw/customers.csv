@@ -1,0 +1,5 @@
+customer_id,account_id,service_location
+C1001,A9001,Winnipeg
+C1002,A9002,Brandon
+C1003,A9003,Portage la Prairie
+, A9004,Invalid example
